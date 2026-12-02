@@ -1,0 +1,6 @@
+{
+  "name": "Kuis Aswaja Kelas 4 SD",
+  "description": "Game kuis pilihan ganda interaktif berbasis poin dan hadiah untuk persiapan ujian semester mata pelajaran Aswaja kelas 4 SD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
